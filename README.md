@@ -72,3 +72,7 @@ GitHub: [@Kyomuhendo-Isihaka](https://github.com/Kyomuhendo-Isihaka)
 ---
 
 > Building practical software for web, mobile and backend systems.
+
+## Android UI regression checks
+
+Use an emulator or test device to navigate from the intro screen to property listings and details. Check back navigation, long property names, missing images and screen rotation. Verify that Glide image failures do not obscure listing text. Record the Android API level with any defect report.
